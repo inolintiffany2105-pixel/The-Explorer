@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fffaf2; font-family: Arial, Helvetica, sans-serif; }
+[class*="font-[family-name:var(--font-lora)]"] { font-family: Georgia, "Times New Roman", serif; }
+::selection { background: #dce6d7; color: #24372c; }
